@@ -1,0 +1,11 @@
+import{j as a}from"./react-vendor-DT_IK5Up.js";import{f as h,B as d}from"./index-ThHNQI4c.js";/**
+ * @license lucide-react v1.31.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const u=[["path",{d:"m15 18-6-6 6-6",key:"1wnfg3"}]],v=h("chevron-left",u);/**
+ * @license lucide-react v1.31.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const j=[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]],g=h("chevron-right",j);function b(c,t,n=1){if(t<=7)return Array.from({length:t},(i,s)=>s+1);const r=[],l=Math.max(2,c-n),o=Math.min(t-1,c+n);r.push(1),l>2&&r.push("…");for(let i=l;i<=o;i+=1)r.push(i);return o<t-1&&r.push("…"),r.push(t),r}function w({page:c,pageSize:t,total:n,onPageChange:r,onPageSizeChange:l,pageSizeOptions:o=[10,20,50,100]}){const i=Math.max(1,Math.ceil(n/t)),s=Math.min(Math.max(1,c),i),m=n===0?0:(s-1)*t+1,x=Math.min(n,s*t),p=b(s,i);return a.jsxs("div",{className:"flex flex-wrap items-center justify-between gap-3 px-1",children:[a.jsxs("div",{className:"flex items-center gap-2 text-sm text-navy-500 dark:text-navy-400",children:[a.jsxs("span",{children:["Showing ",m,"–",x," of ",n.toLocaleString()]}),l&&a.jsx("select",{"aria-label":"Rows per page",value:t,onChange:e=>l(Number(e.target.value)),className:"rounded-lg border border-navy-200 bg-white px-2 py-1 text-sm text-navy-700 dark:border-slate-600 dark:bg-slate-800 dark:text-navy-200",children:o.map(e=>a.jsxs("option",{value:e,children:[e," / page"]},e))})]}),a.jsxs("div",{className:"flex items-center gap-1",children:[a.jsx(d,{variant:"outline",size:"sm",onClick:()=>r(s-1),disabled:s<=1,"aria-label":"Previous page",children:a.jsx(v,{className:"h-4 w-4","aria-hidden":"true"})}),p.map((e,f)=>e==="…"?a.jsx("span",{className:"px-1 text-sm text-navy-400 dark:text-navy-500",children:"…"},`ellipsis-${f}`):a.jsx(d,{variant:e===s?"primary":"outline",size:"sm",onClick:()=>r(e),"aria-label":`Page ${e}`,"aria-current":e===s?"page":void 0,children:e},e)),a.jsx(d,{variant:"outline",size:"sm",onClick:()=>r(s+1),disabled:s>=i,"aria-label":"Next page",children:a.jsx(g,{className:"h-4 w-4","aria-hidden":"true"})})]})]})}export{w as P};
