@@ -1,1 +1,1 @@
-Link:- https://manavmrp-dev.github.io/SIH-Website/**
+Link:- https://manavmrp-dev.github.io/SIH-Website/
